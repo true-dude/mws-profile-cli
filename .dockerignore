@@ -1,0 +1,7 @@
+.git
+mws
+mws-local
+*.exe
+*.test
+coverage.out
+.DS_Store

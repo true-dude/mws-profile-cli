@@ -1,0 +1,8 @@
+mws
+mws-local
+*.exe
+*.test
+*.yaml
+coverage.out
+
+.DS_Store

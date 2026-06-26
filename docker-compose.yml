@@ -1,0 +1,11 @@
+services:
+  mws:
+    build:
+      context: .
+    image: mws-profile-cli:local
+    working_dir: /work
+    volumes:
+      - ${PWD:-.}:/work
+    init: true
+    entrypoint: ["/usr/local/bin/mws"]
+    command: ["help"]
